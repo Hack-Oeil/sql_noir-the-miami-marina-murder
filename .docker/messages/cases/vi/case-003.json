@@ -1,0 +1,14 @@
+{
+  "id": "case-003",
+  "title": "The Miami Marina Murder",
+  "description": "Một thi thể được tìm thấy tại Coral Bay Marina. Hai nghi phạm tiềm năng được nhìn thấy lần cuối gần hiện trường. Hãy tìm kẻ giết người và đưa hắn ra công lý.",
+  "brief": "Một thi thể được tìm thấy trôi gần bến tàu Coral Bay Marina vào rạng sáng ngày 14 tháng 8 năm 1986. Nhiệm vụ của bạn là truy tìm kẻ sát nhân.\nVụ án này có thể đòi hỏi sử dụng lệnh JOIN, tìm kiếm với ký tự đại diện và suy luận logic. Hãy bắt đầu điều tra, thám tử.",
+  "objectives": [
+    "Tìm kẻ giết người. (Bắt đầu bằng việc tìm hiện trường vụ án và tiếp tục từ đó)"
+  ],
+  "solution": {
+    "answer": "Thomas Brown",
+    "successMessage": "Công việc phá án tuyệt vời! Thomas Brown đã thú nhận tội ác. Đây là FLAG của bạn: FLAG{th0m4s_br0wn_murd3r3r}",
+    "explanation": "Cuộc điều tra bắt đầu với hai nghi phạm từ hiện trường: một người sống tại Ocean Drive và một người có tên kết thúc bằng \"ez\".\nSau khi thẩm vấn, hồ sơ nhận phòng khách sạn được lọc theo ngày và kết hợp dữ liệu giám sát.\nChỉ có ba người khớp với các điều kiện.\nSau khi thẩm vấn sâu hơn, Thomas Brown đã thú nhận tội giết người."
+  }
+}

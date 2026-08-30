@@ -1,0 +1,12 @@
+services:
+  webserver:
+    build:
+      context: ./.docker/
+    environment:
+      - HOOS_CTF_EMAIL=${HOOS_CTF_EMAIL:-}
+      - HOOS_CTF_USERNAME=${HOOS_CTF_USERNAME:-}
+      - LANGUAGE=${LANGUAGE:-fr}
+    labels:
+      ho.ctf.cyrhades: "1"
+    ports:
+      - ${PORT:-80}:80

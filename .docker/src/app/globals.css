@@ -1,0 +1,214 @@
+@import url("https://fonts.googleapis.com/css2?family=Special+Elite&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  .font-detective {
+    font-family: "Special Elite", monospace;
+  }
+
+  .font-cjk {
+    font-family: var(--font-noto-sans-sc), "Noto Sans SC", system-ui, sans-serif;
+  }
+
+  html {
+    min-height: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-image: url("https://www.transparenttextures.com/patterns/paper.png");
+    background-color: rgb(254 243 199 / 0.9); /* amber-50 with transparency */
+  }
+}
+
+@layer utilities {
+  .scale-102 {
+    transform: scale(1.02);
+  }
+
+  .paper-texture {
+    background-image: url("https://www.transparenttextures.com/patterns/old-paper.png");
+    background-color: rgb(
+      254 252 232 / 0.95
+    ); /* light yellow with transparency */
+  }
+
+  .paper-texture-dark {
+    background-image: url("https://www.transparenttextures.com/patterns/paper-fibers.png");
+    background-color: rgb(120 53 15 / 0.95); /* amber-900 with transparency */
+  }
+}
+
+/* ----------------------------------------------------------------------- */
+/* Case Cracked celebration animations                                      */
+/* ----------------------------------------------------------------------- */
+
+@keyframes card-reveal {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes stamp-in {
+  0% {
+    opacity: 0;
+    transform: rotate(-18deg) scale(1.5);
+  }
+  60% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(-8deg) scale(1);
+  }
+}
+
+@keyframes badge-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  70% {
+    transform: scale(1.12);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes cta-rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-8px);
+  }
+  40% {
+    transform: translateX(7px);
+  }
+  60% {
+    transform: translateX(-5px);
+  }
+  80% {
+    transform: translateX(3px);
+  }
+}
+
+@layer utilities {
+  .animate-card-reveal {
+    animation: card-reveal 250ms ease-out both;
+  }
+
+  .animate-stamp-in {
+    animation: stamp-in 450ms cubic-bezier(0.22, 1, 0.36, 1) 120ms both;
+  }
+
+  .animate-badge-pop {
+    animation: badge-pop 420ms cubic-bezier(0.22, 1, 0.36, 1) 220ms both;
+  }
+
+  /* Staggered so the reward lands first, then the offer rises in. */
+  .animate-cta-rise {
+    animation: cta-rise 360ms ease-out 700ms both;
+  }
+
+  .animate-shake {
+    animation: shake 300ms ease-in-out both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-card-reveal,
+  .animate-stamp-in,
+  .animate-badge-pop,
+  .animate-cta-rise,
+  .animate-shake {
+    animation: none !important;
+  }
+}
+
+/* SQL Editor Syntax Highlighting */
+.sql-keyword {
+  color: #fcd34d; /* amber-300 */
+}
+
+.sql-string {
+  color: #6ee7b7; /* emerald-300 */
+}
+
+.sql-number {
+  color: #7dd3fc; /* sky-300 */
+}
+
+.sql-comment {
+  color: #d97706; /* amber-600 */
+}
+
+.sql-placeholder {
+  color: rgba(217, 119, 6, 0.5); /* amber-700/50 */
+}
+
+/* RTL Support for Arabic */
+html[dir="rtl"] body,
+html[dir="rtl"] div,
+html[dir="rtl"] p,
+html[dir="rtl"] span,
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] h4,
+html[dir="rtl"] h5,
+html[dir="rtl"] h6,
+html[dir="rtl"] section,
+html[dir="rtl"] article,
+html[dir="rtl"] header,
+html[dir="rtl"] footer,
+html[dir="rtl"] main,
+html[dir="rtl"] aside,
+html[dir="rtl"] nav,
+html[dir="rtl"] input,
+html[dir="rtl"] textarea,
+html[dir="rtl"] select,
+html[dir="rtl"] button {
+  direction: rtl !important;
+  text-align: right !important;
+}
+
+html[dir="rtl"] [class*='col-'] {
+  float: right;
+}
+
+/* Ensure code blocks, tables and SQL editors stay LTR */
+html[dir="rtl"] pre,
+html[dir="rtl"] code,
+html[dir="rtl"] .font-mono,
+html[dir="rtl"] [class*="cm-"],
+html[dir="rtl"] .monaco-editor,
+html[dir="rtl"] textarea.font-mono,
+html[dir="rtl"] input.font-mono,
+html[dir="rtl"] table {
+  direction: ltr !important;
+  text-align: left !important;
+}
+

@@ -1,0 +1,531 @@
+{
+  "restore": {
+    "title": "Restaure sua compra",
+    "intro": "Comprou uma Licença de Detetive mas ainda não tem acesso? Informe o e-mail usado no checkout e nós a restauramos na sua conta.",
+    "signInPrompt": "Entre na sua conta primeiro e depois restaure a compra.",
+    "signInButton": "Entrar",
+    "emailLabel": "E-mail do checkout",
+    "emailPlaceholder": "voce@exemplo.com",
+    "button": "Restaurar acesso",
+    "busy": "Restaurando...",
+    "success": "Pronto. Sua Licença de Detetive foi restaurada. Vá para os casos e comece a investigar.",
+    "notFound": "Nenhuma compra não reivindicada foi encontrada para esse e-mail. Confira o e-mail no seu recibo da Stripe ou contate support@sqlnoir.com.",
+    "error": "Algo deu errado. Tente novamente ou contate support@sqlnoir.com.",
+    "goToCases": "Ir para os casos",
+    "alreadyPurchased": "Já comprou? Restaure o acesso"
+  },
+  "common": {
+    "appName": "SQLNoir",
+    "xp": "XP",
+    "xpLabel": "XP: {amount}",
+    "xpRequired": "{amount} XP necessários",
+    "new": "NOVO",
+    "solved": "RESOLVIDO",
+    "locked": "Bloqueado",
+    "menu": "Menu",
+    "share": "Compartilhar",
+    "loading": "Carregando...",
+    "null": "NULL",
+    "error": "Ocorreu um erro",
+    "close": "Fechar",
+    "back": "Voltar",
+    "blog": "Blog"
+  },
+  "nav": {
+    "home": "Início",
+    "cases": "Casos",
+    "help": "Ajuda",
+    "blog": "Diário do Detetive",
+    "journal": "Diário",
+    "journalFull": "Diário do Detetive",
+    "github": "GitHub",
+    "startInvestigation": "Iniciar Investigação"
+  },
+  "home": {
+    "heroTitle": "Aprenda SQL jogando - resolva crimes com suas próprias consultas",
+    "heroSubtitle": "Jogo de SQL detetive 100% em português. Comece de graça e desvende crimes com SELECT, JOIN, WHERE - você é o investigador.",
+    "startInvestigation": "Iniciar Investigação",
+    "welcomeDetective": "Bem-vindo, Detetive",
+    "welcomeMessage": "A cidade está agitada. Novas evidências acabaram de chegar à sua mesa.",
+    "openCaseFiles": "Abrir os Arquivos do Caso",
+    "learnMore": "↓ Saiba Mais ↓",
+    "featureQueryDriven": "Casos orientados por queries",
+    "featureQueryDrivenDesc": "Cada pista está escondida em um banco de dados. Use SQL para interrogar os dados e expor o culpado.",
+    "featureNoSetup": "Sem configuração",
+    "featureNoSetupDesc": "Workspace SQL integrado com SQL.js. Basta abrir um caso e começar a investigar.",
+    "featureEarnXP": "Ganhe XP de detetive",
+    "featureEarnXPDesc": "Resolva casos para acumular XP e subir de nível no seu distintivo conforme enfrenta investigações cada vez mais difíceis.",
+    "howItWorksTitle": "Como o SQLNoir funciona",
+    "howItWorksP1": "Cada caso coloca você em uma investigação com narrativa. Você lê o briefing, estuda o esquema do banco de dados e executa consultas SQL em um editor integrado para descobrir pistas. Conforme você conecta tabelas, elimina suspeitos e valida álibis, você pratica padrões reais de SQL: filtros, joins, agregações e subconsultas. Sem configuração ou instalação. Basta abrir um arquivo de caso e começar a interrogar os dados.",
+    "howItWorksP2": "O seu progresso é rastreado com XP, então você pode começar como novato e evoluir até se tornar um investigador experiente. Casos para iniciantes ensinam fundamentos, enquanto casos avançados desafiam com joins em camadas e condições mais complexas.",
+    "howItWorksP3": "Pronto para ver em ação?",
+    "startSolvingCases": "Comece a Resolver Casos",
+    "whoIsThisFor": "Para quem é",
+    "audienceDevelopers": "Desenvolvedores que querem uma forma prática e narrativa de praticar fundamentos de SQL e joins.",
+    "audienceAnalysts": "Analistas de dados se preparando para entrevistas que precisam de cenários realistas de consultas.",
+    "audienceStudents": "Estudantes que aprendem mais rápido com narrativa e feedback imediato do que com livros didáticos.",
+    "audienceInstructors": "Instrutores buscando exercícios de SQL envolventes sem necessidade de configuração de ambiente.",
+    "faqTitle": "Perguntas frequentes",
+    "faqSubtitle": "Respostas rápidas antes de começar seu primeiro caso.",
+    "faqAccountQ": "Preciso de uma conta para jogar?",
+    "faqAccountA": "Você pode abrir e resolver casos sem criar uma conta. Faça login para rastrear XP, progresso e casos resolvidos entre dispositivos.",
+    "faqAccessQ": "Como funciona o acesso?",
+    "faqAccessA": "Três casos iniciais são gratuitos, sem precisar de conta. Os demais casos são desbloqueados com a Licença de Detetive, uma compra única e vitalícia, não uma assinatura. O XP acompanha o seu progresso conforme você resolve casos.",
+    "faqSqlQ": "O que preciso saber de SQL?",
+    "faqSqlA": "Iniciantes podem começar com SELECTs simples. Casos intermediários e avançados introduzem joins, agrupamento, filtros e subconsultas conforme você progride.",
+    "faqInterviewQ": "Isso ajuda em entrevistas?",
+    "faqInterviewA": "Sim. Os casos simulam puzzles de dados realistas que você pode encontrar em entrevistas de dados e engenharia. É ótimo para praticar com narrativa sem bancos de questões repetitivas.",
+    "faqHintsQ": "E se eu travar em um caso?",
+    "faqHintsA": "Todo caso traz uma visualização do esquema e uma lista de objetivos para te guiar, além de um painel de notas para registrar seu raciocínio. Se mesmo assim travar, a comunidade no Discord e a página de ajuda são bons lugares para perguntar.",
+    "cta": {
+      "default": "Iniciar Investigação",
+      "startInvestigating": "Começar a Investigar",
+      "solveFirstCase": "Resolva Seu Primeiro Caso",
+      "beginMystery": "Desvende o Mistério"
+    }
+  },
+  "cases": {
+    "caseFiles": "Arquivos de Caso",
+    "unsyncedNote": "Não sincronizado - entre para salvar seu XP",
+    "beginner": "Iniciante",
+    "beginnerDesc": "Perfeito para quem está começando com SQL. Aprenda os fundamentos de consultas e análise de dados.",
+    "intermediate": "Intermediário",
+    "intermediateDesc": "Para investigadores com conhecimento básico de SQL. Enfrente consultas e otimizações mais complexas.",
+    "advanced": "Avançado",
+    "advancedDesc": "Casos de nível especialista que exigem conhecimento profundo de SQL e habilidades de resolução de problemas.",
+    "metadata": {
+      "title": "Arquivos de Caso | Jogue cenários interativos de detetive SQL",
+      "description": "Navegue pelos casos do SQLNoir em diferentes níveis. Resolva cenários interativos de detetive, ganhe XP e aprimore suas habilidades em SQL.",
+      "ogTitle": "Arquivos de Caso | Jogue cenários interativos de detetive SQL",
+      "ogDescription": "Escolha um caso, interrogue suspeitos com SQL e ganhe XP conforme resolve cada investigação.",
+      "ogAlt": "Arquivos de caso do SQLNoir",
+      "collectionName": "Arquivos de Caso SQLNoir",
+      "collectionDescription": "Casos interativos de detetive SQL em três níveis de dificuldade, do iniciante ao avançado."
+    }
+  },
+  "caseSolver": {
+    "caseBrief": "Briefing do Caso",
+    "sqlWorkspace": "Workspace SQL",
+    "schema": "Esquema",
+    "notes": "Anotações",
+    "submit": "Enviar",
+    "backToCases": "Voltar aos Casos",
+    "back": "Voltar",
+    "sideBySide": "Lado a Lado",
+    "stackView": "Visualização Empilhada",
+    "tab1": "Aba 1",
+    "tab2": "Aba 2"
+  },
+  "caseStudy": {
+    "objectives": "Objetivos",
+    "sqlQuery": "Consulta SQL",
+    "executesHighlighted": "Executa apenas o texto selecionado",
+    "executesFullEditor": "Executa todo o conteúdo do editor",
+    "executesSelection": "Executa apenas o texto selecionado",
+    "executesAll": "Executa todo o conteúdo do editor",
+    "executing": "Executando...",
+    "execute": "Executar",
+    "enter": "Enter",
+    "ctrlEnter": "Ctrl + Enter",
+    "errorInQuery": "Erro na consulta",
+    "results": "Resultados",
+    "noResults": "Sem resultados ainda. Execute uma consulta para ver os resultados.",
+    "queryEmpty": "A consulta não pode estar vazia",
+    "queryResultInvalid": "A estrutura do resultado da consulta é inválida",
+    "loadingDatabase": "Carregando banco de dados...",
+    "failedToLoadDatabase": "Falha ao carregar banco de dados",
+    "primaryKey": "Chave Primária",
+    "foreignKey": "Chave Estrangeira",
+    "schemaTip": "Dica: Você pode arrastar e reposicionar as tabelas para organizar a visualização do esquema",
+    "loadingSchema": "Carregando esquema...",
+    "failedToLoadSchema": "Falha ao carregar esquema",
+    "noTablesFound": "Nenhuma tabela encontrada no banco de dados.",
+    "tableView": "Visualização de Tabela",
+    "graphView": "Visualização em Grafo",
+    "copyTableName": "Copiar nome da tabela",
+    "column": "Coluna",
+    "type": "Tipo",
+    "key": "Chave",
+    "editorPlaceholder": "SELECT * FROM crime_scene WHERE..."
+  },
+  "solution": {
+    "caseSolved": "Caso Resolvido!",
+    "caseClosedStamp": "Caso Encerrado",
+    "explanation": "Explicação",
+    "saveXpNote": "Seu XP está salvo neste dispositivo. Entre quando quiser para manter o progresso entre dispositivos.",
+    "unlockRemainingCases": "Desbloqueie os casos restantes",
+    "unlockRemainingDesc": "Você resolveu todos os casos gratuitos. Obtenha uma Licença de Detetive para desvendar todas as investigações restantes.",
+    "fullArchiveTitle": "Pronto para o arquivo completo?",
+    "fullArchiveDesc": "Desbloqueie todas as investigações intermediárias e avançadas com uma Licença de Detetive.",
+    "unlockAllCasesCta": "Desbloquear todos os casos",
+    "enjoyedMystery": "Gostou do mistério?",
+    "shareMessage": "Compartilhe o SQLNoir com outro detetive e veja se ele também consegue resolver.",
+    "shareSqlnoir": "Compartilhar SQLNoir",
+    "submitFindings": "Enviar Suas Descobertas",
+    "notQuiteRight": "A Pista Esfriou",
+    "tryAgainMessage": "Reexamine as evidências e siga uma nova pista.",
+    "tryAgain": "Tentar Novamente",
+    "submitDescription": "Envie o nome do suspeito que você descobriu na investigação para ver se desvendou o caso.",
+    "yourAnswer": "Sua Resposta",
+    "enterAnswer": "Digite sua resposta...",
+    "answerHint": "Digite o nome específico que você encontrou na sua investigação.",
+    "submitting": "Enviando...",
+    "submitSolution": "Enviar Solução",
+    "progressError": "Ocorreu um erro ao atualizar o progresso"
+  },
+  "notes": {
+    "title": "Anotações da Investigação",
+    "placeholder": "Faça anotações sobre sua investigação aqui...",
+    "autoSaveMessage": "Suas anotações são salvas automaticamente localmente e persistem entre sessões."
+  },
+  "share": {
+    "title": "Solucionem crimes juntos!",
+    "shareTitle": "SQL Noir - Aprenda SQL resolvendo crimes",
+    "twitter": "Twitter",
+    "facebook": "Facebook",
+    "linkedin": "LinkedIn",
+    "copyLink": "Copiar Link",
+    "linkCopied": "Link copiado!"
+  },
+  "auth": {
+    "welcomeBack": "Bem-vindo de Volta, Detetive",
+    "joinInvestigation": "Junte-se à Investigação",
+    "signInWithGoogle": "Entrar com Google",
+    "signUpWithGoogle": "Cadastrar com Google",
+    "orContinueWithEmail": "Ou continue com email",
+    "email": "Email",
+    "password": "Senha",
+    "passwordHint": "A senha deve ter pelo menos 6 caracteres",
+    "processing": "Processando...",
+    "signInWithEmail": "Entrar com Email",
+    "signUpWithEmail": "Cadastrar com Email",
+    "noAccount": "Não tem uma conta? Cadastre-se",
+    "hasAccount": "Já tem uma conta? Entre",
+    "authNotAvailable": "Autenticação não disponível",
+    "googleSignInError": "Ocorreu um erro durante o login com Google",
+    "invalidCredentials": "Email ou senha inválidos. Tente novamente.",
+    "emailNotConfirmed": "Por favor, confirme seu endereço de email antes de entrar.",
+    "accountExists": "Uma conta com este email já existe. Por favor, faça login.",
+    "weakPassword": "A senha deve ter pelo menos 6 caracteres.",
+    "accountCreated": "Conta criada! Agora você pode entrar.",
+    "genericError": "Ocorreu um erro",
+    "detectiveProfile": "Perfil do Detetive",
+    "experiencePoints": "Pontos de Experiência",
+    "casesSolved": "Casos Resolvidos: {count}",
+    "licensedDetective": "Detetive Licenciado",
+    "licenseActiveSubtitle": "Todos os casos desbloqueados",
+    "signOut": "Sair"
+  },
+  "help": {
+    "title": "Travou em um caso?",
+    "subtitle": "Todo detetive precisa de uma rede. Tem uma pista para compartilhar ou precisa de ajuda para resolver um caso difícil?",
+    "startNew": "Comece uma nova investigação nos",
+    "caseFiles": "arquivos de caso",
+    "orBrowse": "ou navegue pelas dicas no",
+    "discordTitle": "QG do Discord",
+    "discordDesc": "Junte-se à comunidade, troque dicas de consultas ou peça uma ajudinha em uma pista complicada.",
+    "enterDiscord": "Entrar no Discord",
+    "githubTitle": "Issues do GitHub",
+    "githubDesc": "Encontrou um bug ou quer propor uma funcionalidade? Abra uma issue e investigaremos.",
+    "reportOnGithub": "Reportar no GitHub",
+    "emailTitle": "Envie um e-mail",
+    "emailDesc": "Dúvidas sobre sua Licença de Detetive ou uma compra? Envie um e-mail e nós ajudamos.",
+    "quickAnswers": "Respostas rápidas",
+    "faqClueQ": "Precisa de uma pista?",
+    "faqClueA": "Confira a aba Esquema primeiro, depois passe no Discord para uma ajudinha.",
+    "faqBugQ": "Encontrou um bug no código?",
+    "faqBugA": "Encontrou um bug ou falha? Reporte no GitHub e investigaremos.",
+    "faqContributeQ": "Quer se juntar à força?",
+    "faqContributeA": "Pull requests são bem-vindos. Pegue uma issue aberta ou nos proponha uma nova ideia de caso.",
+    "metadata": {
+      "title": "Ajuda e Suporte",
+      "description": "Obtenha ajuda com os casos do SQLNoir, junte-se à comunidade ou reporte bugs. Encontre respostas, Discord e links de suporte no GitHub."
+    }
+  },
+  "blog": {
+    "title": "Diário do Detetive",
+    "subtitle": "Blog de SQL",
+    "pageTitle": "Diário do Detetive - Página {pageNum}",
+    "readFullArticle": "Ler artigo completo",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "paginationLabel": "Paginação do blog",
+    "noPosts": "Nenhum post disponível ainda. Volte em breve!",
+    "metadata": {
+      "title": "Diário do Detetive | Blog de SQL",
+      "description": "Tutoriais de SQL, dicas e recomendações de jogos do diário do detetive SQLNoir.",
+      "ogAlt": "Blog do SQLNoir",
+      "rssTitle": "SQLNoir - Diário do Detetive",
+      "rssDescription": "Tutoriais de SQL, dicas e recomendações de jogos do diário do detetive SQLNoir."
+    }
+  },
+  "gameApp": {
+    "sqlNoir": "SQL Noir",
+    "solveMysteriesThroughSQL": "Solucione mistérios com SQL.",
+    "startInvestigation": "Iniciar Investigação",
+    "detectivesTip": "Dica do Detetive: {tip}",
+    "starOnGitHub": "Estrela no GitHub",
+    "joinDiscord": "Entrar no Discord",
+    "readDetectivesJournal": "Ler o Diário do Detetive",
+    "shareSqlNoir": "Compartilhar SQL Noir",
+    "sqlTips": {
+      "tip1": "Comente suas consultas SQL complexas",
+      "tip2": "Use aspas simples para valores de texto: WHERE name = 'John'",
+      "tip3": "Termine suas instruções SQL com ponto e vírgula (;)"
+    }
+  },
+  "blogComponents": {
+    "quickQuiz": {
+      "title": "Quiz Rápido",
+      "correct": "Correto!",
+      "notQuite": "Não exatamente",
+      "tryAgain": "Tentar Novamente"
+    },
+    "detectiveTip": {
+      "detectivesNote": "Nota do Detetive",
+      "watchOut": "Atenção",
+      "keyClue": "Pista-Chave"
+    },
+    "mysteryTeaser": {
+      "difficulty": "Dificuldade",
+      "tryThisCase": "Tente este caso"
+    },
+    "difficultyBadge": {
+      "beginner": "Iniciante",
+      "intermediate": "Intermediário",
+      "advanced": "Avançado"
+    },
+    "beforeAfter": {
+      "before": "Antes",
+      "after": "Depois"
+    },
+    "cheatSheet": {
+      "title": "Cola"
+    },
+    "sqlBreakdown": {
+      "title": "Análise SQL"
+    }
+  },
+  "license": {
+    "upgradeTitle": "Upgrade para Licença de Detetive",
+    "upgradeSubtitle": "Desbloqueie o arquivo completo de casos e todas as futuras investigações pagas.",
+    "unlockCases": "Desbloqueie todos os casos pagos",
+    "unlockCasesDesc": "Investigações intermediárias e avançadas com desafios mais profundos de SQL",
+    "earnBadges": "Continue acumulando XP",
+    "earnBadgesDesc": "Acompanhe casos resolvidos e progresso no arquivo completo",
+    "supportDev": "Apoie o desenvolvimento indie",
+    "supportDevDesc": "Ajude-nos a criar mais casos e manter o SQLNoir crescendo",
+    "oneTimePayment": "Pagamento único, seu para sempre",
+    "getYourLicense": "Obter sua Licença",
+    "continueWithFree": "Continuar com casos gratuitos",
+    "getLicense": "Obter Licença de Detetive",
+    "redirecting": "Redirecionando...",
+    "somethingWentWrong": "Algo deu errado. Tente novamente.",
+    "checkingCredentials": "Verificando credenciais...",
+    "caseClassified": "Caso Classificado",
+    "caseClassifiedDesc": "Esta investigação requer uma Licença de Detetive. Faça o upgrade para acessar todos os casos intermediários e avançados.",
+    "backToCaseFiles": "Voltar aos Arquivos de Caso",
+    "licenseRequired": "Licença Necessária",
+    "unlockCase": "Desbloquear caso",
+    "unlockAllCases": "Desbloqueie todos os casos com uma Licença de Detetive",
+    "unlockAllCasesDesc": "Compra única. Acesso total a todos os 6 casos, todos os níveis de dificuldade, prática ilimitada.",
+    "teamLicense": "Precisa de uma licença para equipe ou instituição de ensino? Escreva para <a>support@sqlnoir.com</a>"
+  },
+  "checkout": {
+    "paymentReceived": "Pagamento Recebido!",
+    "welcomeDetective": "Bem-vindo, Detetive",
+    "signInToActivate": "Entre para ativar sua Licença de Detetive e desbloquear todos os casos.",
+    "activatingLicense": "Ativando sua licença...",
+    "licenseActive": "Sua Licença de Detetive está ativa. Todos os 6 casos estão desbloqueados e esperando por você.",
+    "activationMissingSession": "Este link de checkout não tem a sessão do Stripe. Abra o link pelo recibo do Stripe ou fale com o suporte.",
+    "activationFailed": "Não conseguimos ativar esta licença automaticamente.",
+    "activationIssue": "A ativação da licença precisa de atenção",
+    "activationIssueHelp": "Verifique se você entrou com o mesmo email usado no checkout. Se ainda não ativar, escreva para support@sqlnoir.com e vamos resolver.",
+    "retryActivation": "Tentar ativar novamente",
+    "signInButton": "Entrar para Ativar Licença",
+    "whatYouGet": "O que você recebe:",
+    "accessAllCases": "Acesso a todos os 6 casos de detetive",
+    "allDifficulties": "Do iniciante ao avançado",
+    "unlimitedPractice": "Prática ilimitada de SQL com esquemas reais",
+    "xpTracking": "Rastreamento de XP e badges de progresso",
+    "openCaseFiles": "Abrir os Arquivos de Caso",
+    "teamLicense": "Dúvidas sobre licenças para equipe ou em volume? Escreva para <a>support@sqlnoir.com</a>"
+  },
+  "localeSwitcher": {
+    "switchToPortuguese": "Mudar para Português",
+    "switchToEnglish": "Mudar para Inglês",
+    "changeLanguage": "Mudar idioma",
+    "portuguese": "Português (BR)",
+    "english": "English",
+    "chinese": "Chinês"
+  },
+  "footer": {
+    "copyright": "© {year} SQLNoir",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos de Serviço",
+    "contact": "Contato",
+    "faq": "Perguntas Frequentes",
+    "purchaseAgreement": "Ao comprar, você concorda com nossos <terms>Termos de Serviço</terms> e nossa <privacy>Política de Privacidade</privacy>."
+  },
+  "cookieConsent": {
+    "message": "Usamos cookies para análises. O sinal DNT (Do Not Track) é respeitado.",
+    "privacyLink": "Política de Privacidade",
+    "accept": "OK"
+  },
+  "paywall": {
+    "title": "Desbloqueie o Arquivo Completo",
+    "subtitle": "Uma Licença de Detetive abre todos os casos intermediários e avançados, além das futuras investigações pagas.",
+    "tierName": "Licença de Detetive",
+    "oneTimePayment": "Pagamento único, seu para sempre",
+    "feature1": "Todos os casos intermediários e avançados",
+    "feature2": "Novos casos assim que forem lançados",
+    "feature3": "Explicações detalhadas das soluções",
+    "ctaUpgrade": "Fazer Upgrade",
+    "ctaMaybeLater": "Talvez depois",
+    "redirecting": "Redirecionando...",
+    "somethingWentWrong": "Algo deu errado. Tente novamente.",
+    "teamLicense": "Precisa de uma licença para equipe ou instituição de ensino? Escreva para <a>support@sqlnoir.com</a>"
+  },
+  "privacy": {
+    "metadata": {
+      "title": "Política de Privacidade",
+      "description": "Política de privacidade do SQLNoir - como coletamos, usamos e protegemos seus dados ao jogar nosso jogo interativo de detetive SQL."
+    },
+    "body": {
+      "title": "Política de Privacidade",
+      "lastUpdated": "Última atualização: 22 de junho de 2026",
+      "collectionTitle": "O que coletamos",
+      "collectionIntro": "Quando você usa o SQLNoir, podemos coletar as seguintes informações:",
+      "collectionAccount": "<strong>Dados da conta:</strong> se você entrar com o Google OAuth (via Supabase), armazenamos seu endereço de e-mail e um ID de usuário.",
+      "collectionAnalytics": "<strong>Dados de análise:</strong> usamos o PostHog e o Vercel Analytics para coletar visualizações de página e dados de uso de recursos de forma anônima.",
+      "collectionCookies": "<strong>Cookies:</strong> cookies de sessão de autenticação (Supabase) e cookies de análise (PostHog).",
+      "useTitle": "Como usamos essas informações",
+      "useItem1": "Para oferecer e aprimorar os recursos e o conteúdo do SQLNoir.",
+      "useItem2": "Para acompanhar seu progresso, XP e casos resolvidos (quando você está conectado).",
+      "useItem3": "Para entender como as pessoas interagem com o site e, assim, torná-lo melhor.",
+      "cookiesTitle": "Cookies",
+      "cookiesIntro": "O SQLNoir utiliza os seguintes cookies:",
+      "cookiesAuth": "<strong>Cookies de autenticação</strong> (Supabase) - para manter você conectado entre as sessões.",
+      "cookiesAnalytics": "<strong>Cookies de análise</strong> (PostHog) - para coletar dados de uso de forma anônima.",
+      "cookiesDisable": "Você pode desativar os cookies nas configurações do seu navegador. Desativar os cookies de autenticação fará com que você precise entrar novamente a cada visita.",
+      "thirdPartyTitle": "Serviços de terceiros",
+      "thirdPartyPosthog": "<strong>PostHog</strong> (<posthog>posthog.com</posthog>) - análise de produto.",
+      "thirdPartyVercel": "<strong>Vercel Analytics</strong> - análise de visualizações de página.",
+      "thirdPartySupabase": "<strong>Supabase</strong> - autenticação e banco de dados.",
+      "thirdPartyStripe": "<strong>Stripe</strong> - processa os pagamentos das Licenças de Detetive pagas.",
+      "thirdPartyNoSell": "Não vendemos seus dados a terceiros.",
+      "retentionTitle": "Retenção de dados",
+      "retentionBody": "Os dados da conta são mantidos enquanto sua conta estiver ativa. Os dados de análise são armazenados de forma anônima e expiram automaticamente de acordo com as políticas de retenção do PostHog e do Vercel.",
+      "rightsTitle": "Seus direitos",
+      "rightsIntro": "De acordo com o GDPR e demais regulamentações de privacidade aplicáveis, você tem o direito de:",
+      "rightsItem1": "Acessar os dados pessoais que mantemos sobre você.",
+      "rightsItem2": "Solicitar a correção de dados imprecisos.",
+      "rightsItem3": "Solicitar a exclusão dos seus dados.",
+      "rightsItem4": "Recusar o rastreamento analítico ativando a configuração <strong>Do Not Track</strong> no seu navegador. O PostHog respeita o sinal DNT.",
+      "rightsExercise": "Para exercer qualquer um desses direitos, entre em contato pelo e-mail abaixo.",
+      "contactTitle": "Contato",
+      "contactBody": "Se você tiver dúvidas sobre esta política de privacidade ou quiser solicitar a exclusão de dados, entre em contato pelo <email>support@sqlnoir.com</email>."
+    }
+  },
+  "terms": {
+    "metadata": {
+      "title": "Termos de Serviço",
+      "description": "Termos de serviço do SQLNoir - regras e condições para usar nossa plataforma interativa de aprendizado de SQL e casos de detetive."
+    },
+    "body": {
+      "title": "Termos de Serviço",
+      "lastUpdated": "Última atualização: 22 de junho de 2026",
+      "overviewTitle": "Visão geral",
+      "overviewBody": "O SQLNoir é uma plataforma interativa de aprendizado de SQL na qual você resolve casos de detetive usando consultas SQL. Ao usar o SQLNoir, você concorda com estes termos. O SQLNoir é fornecido \"no estado em que se encontra\", sem qualquer tipo de garantia.",
+      "accountsTitle": "Contas e acesso",
+      "accountsIntro": "Você pode usar o SQLNoir sem criar uma conta. Entrar com o Google OAuth permite acompanhar seu progresso entre dispositivos.",
+      "accountsFreeTier": "<strong>Acesso gratuito:</strong> três casos iniciais são gratuitos - sem necessidade de conta ou pagamento. Os demais casos são desbloqueados com uma Licença de Detetive de pagamento único.",
+      "accountsLicense": "<strong>Licença de Detetive:</strong> três casos iniciais são gratuitos. Para desbloquear os demais casos é necessária uma Licença de Detetive de pagamento único - um único pagamento vitalício, não uma assinatura. A licença nunca expira e inclui futuros casos pagos sem custo adicional.",
+      "paymentsTitle": "Pagamentos",
+      "paymentsBody": "Três casos iniciais são gratuitos. Para desbloquear os demais casos é necessária uma Licença de Detetive de pagamento único - um único pagamento vitalício, sem cobranças recorrentes ou mensais. Os pagamentos são processados de forma segura pela <stripe>Stripe</stripe>. Se você tiver qualquer problema, entre em contato conosco e faremos o possível para ajudar.",
+      "refundTitle": "Reembolsos",
+      "refundBody": "Oferecemos reembolso de 14 dias, sem perguntas, e ajudamos qualquer cliente insatisfeito mesmo após esse prazo. Para solicitar um reembolso, escreva para <email>support@sqlnoir.com</email>.",
+      "ugcTitle": "Conteúdo gerado pelo usuário",
+      "ugcBody": "As consultas SQL que você escreve no SQLNoir são executadas localmente no seu navegador usando o SQL.js. Nós não armazenamos, coletamos nem compartilhamos suas consultas.",
+      "acceptableUseTitle": "Uso aceitável",
+      "acceptableUseIntro": "Você concorda em não:",
+      "acceptableUseItem1": "Usar ferramentas automatizadas para raspar ou rastrear o conteúdo do SQLNoir.",
+      "acceptableUseItem2": "Tentar interromper ou abusar do serviço.",
+      "acceptableUseItem3": "Redistribuir ou revender o conteúdo dos casos sem autorização.",
+      "ipTitle": "Propriedade intelectual",
+      "ipBody": "Todos os casos, histórias, personagens e códigos do SQLNoir são protegidos por direitos autorais do SQLNoir e de seu criador. Você não pode reproduzir ou redistribuir esse conteúdo sem autorização por escrito.",
+      "terminationTitle": "Encerramento",
+      "terminationBody": "Reservamo-nos o direito de suspender ou encerrar contas que violem estes termos.",
+      "changesTitle": "Alterações destes termos",
+      "changesBody": "Podemos atualizar estes termos periodicamente. O uso contínuo do SQLNoir após as alterações constitui aceitação dos termos atualizados.",
+      "contactTitle": "Contato",
+      "contactBody": "Dúvidas sobre estes termos? Entre em contato pelo e-mail <email>support@sqlnoir.com</email>."
+    }
+  },
+  "contact": {
+    "metadata": {
+      "title": "Contato",
+      "description": "Entre em contato com a equipe do SQLNoir. Reporte bugs, sugira funcionalidades ou junte-se à nossa comunidade no Discord para entusiastas de SQL."
+    },
+    "body": {
+      "title": "Contato",
+      "intro": "Tem uma pergunta, encontrou um bug ou só quer mandar um oi? Fale com a gente!",
+      "emailLabel": "E-mail",
+      "githubLabel": "GitHub",
+      "discordLabel": "Discord"
+    }
+  },
+  "checkoutSuccess": {
+    "metadata": {
+      "title": "Compra Concluída",
+      "description": "Sua compra da Licença de Detetive está completa. Entre para ativar sua licença e desbloquear todos os casos do SQLNoir."
+    }
+  },
+  "metadata": {
+    "siteTitle": "Jogo Interativo de SQL | Aprenda SQL Resolvendo Casos de Detetive | SQLNoir",
+    "siteDescription": "SQLNoir é um jogo interativo de SQL onde você soluciona crimes e mistérios usando consultas SQL. Aprenda SQL sendo detetive neste envolvente jogo de aprendizado.",
+    "ogAlt": "SQLNoir jogo interativo de detetive SQL"
+  },
+  "faq": {
+    "metadata": {
+      "title": "Perguntas Frequentes",
+      "description": "Respostas para dúvidas comuns sobre a Licença de Detetive vitalícia do SQLNoir, reembolsos, preços por país, casos gratuitos, jogo offline e suporte."
+    },
+    "body": {
+      "title": "Perguntas Frequentes",
+      "intro": "Dúvidas comuns sobre comprar e jogar o SQLNoir. Não encontrou o que precisa? Escreva para support@sqlnoir.com.",
+      "q1": {
+        "question": "É uma assinatura ou uma compra única?",
+        "answer": "É uma compra única, não uma assinatura. Você compra a Licença de Detetive vitalícia uma vez e ela nunca expira. A licença também inclui os futuros casos pagos que lançarmos, sem custo adicional. Não há cobranças recorrentes."
+      },
+      "q2": {
+        "question": "Paguei mas não consigo acessar os casos. O que faço?",
+        "answer": "Isso costuma acontecer quando a compra foi feita de forma anônima, antes de entrar na conta. Entre com qualquer conta, reabra um caso bloqueado e clique em Obter Licença para reivindicar sua compra. Se ainda estiver bloqueado, escreva para <email>support@sqlnoir.com</email> e nós resolveremos."
+      },
+      "q3": {
+        "question": "Posso pedir reembolso?",
+        "answer": "Sim. Oferecemos reembolso de 14 dias, sem perguntas, e ajudamos qualquer cliente insatisfeito mesmo após esse prazo. Basta escrever para <email>support@sqlnoir.com</email>."
+      },
+      "q4": {
+        "question": "Por que o preço é diferente no meu país?",
+        "answer": "Usamos preços justos baseados no poder de compra. O preço é ajustado automaticamente ao poder de compra local do seu país, então pode ser diferente do que outras pessoas veem. Isso é intencional, não um erro."
+      },
+      "q5": {
+        "question": "Quais casos são gratuitos?",
+        "answer": "Três casos iniciais são gratuitos para jogar. Os demais exigem uma Licença de Detetive."
+      },
+      "q6": {
+        "question": "Posso jogar offline?",
+        "answer": "Você pode trabalhar em um caso no navegador sem conexão, mas verificar suas respostas exige conexão com a internet."
+      },
+      "q7": {
+        "question": "Vocês oferecem licenças para equipes, salas de aula ou educação?",
+        "answer": "Sim, com descontos. Escreva para <email>support@sqlnoir.com</email> para receber um orçamento e nós cuidamos de tudo."
+      },
+      "q8": {
+        "question": "Como obtenho ajuda ou relato um bug?",
+        "answer": "Escreva para <email>support@sqlnoir.com</email> ou entre na nossa comunidade no <discord>Discord</discord>. Teremos prazer em ajudar."
+      }
+    }
+  }
+}

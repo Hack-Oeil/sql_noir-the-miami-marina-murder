@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.sqlnoir.com/sitemap.xml
+
+# Block unnecessary paths
+Disallow: /api/
+Disallow: /*.json$
+Disallow: /*?*utm_*

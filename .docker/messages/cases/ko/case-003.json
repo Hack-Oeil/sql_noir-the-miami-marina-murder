@@ -1,0 +1,14 @@
+{
+  "id": "case-003",
+  "title": "The Miami Marina Murder",
+  "description": "Coral Bay Marina에서 시신이 발견되었습니다. 현장 근처에서 두 명의 용의자가 목격되었습니다. 살인범을 찾아 법의 심판을 받게 하세요.",
+  "brief": "1986년 8월 14일 이른 아침, Coral Bay Marina 부두 근처에서 시신이 발견되었습니다. 탐정님, 당신의 임무는 살인범을 찾아내는 것입니다.\n이 사건은 JOIN, 와일드카드 검색, 논리적 추론이 필요할 수 있습니다. 조사를 시작하세요.",
+  "objectives": [
+    "살인범을 찾으세요. (범죄 현장을 먼저 찾고 거기서부터 시작하세요)"
+  ],
+  "solution": {
+    "answer": "Thomas Brown",
+    "successMessage": "훌륭한 수사였습니다, 탐정님! Thomas Brown이 범행을 자백했습니다. 획득한 FLAG: FLAG{th0m4s_br0wn_murd3r3r}",
+    "explanation": "수사는 범죄 현장의 두 용의자(Ocean Drive 거주자, 이름이 \"ez\"로 끝나는 자)로부터 시작되었습니다.\n그들을 심문한 후, 호텔 체크인 기록을 날짜와 감시 카메라 기록으로 필터링했습니다.\n두 필터에 모두 일치하는 사람은 단 3명이었습니다.\n이들을 심문한 끝에 Thomas Brown이 범행을 자백했습니다."
+  }
+}

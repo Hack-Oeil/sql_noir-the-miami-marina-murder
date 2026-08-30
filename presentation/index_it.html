@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+
+<head lang="it">
+    <meta charset="UTF-8">
+    <!--Page Title-->
+    <title>Hack-Oeil - Le CTF di Cyrhades</title>
+    <!--Meta Keywords and Description-->
+    <meta name="keywords" content="">
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <link rel="shortcut icon" href="./assets/images/favicon.ico" title="Favicon" />
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700,800' rel='stylesheet' type='text/css'>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.self !== window.top) {
+                document.querySelectorAll('a').forEach((link) => {
+                    link.addEventListener('click', (event) => {
+                        const a = event.target.closest('a[href^="http"]');
+                        if (a) {
+                            event.preventDefault();
+                            window.parent.postMessage({
+                                type: "open-external",
+                                url: a.href
+                            }, "*");
+                        }
+                    });
+                });
+            }
+        });
+    </script>
+</head>
+
+<body>
+
+    <div id="wrapper">
+        <!--Main Content Area-->
+        <main id="content">
+            <!--Ctf-->
+            <section class="ctf scrollto">
+                <div class="row clearfix">
+                    <div class="col-39">
+                        <div class="section-heading">
+                            <h3>Caso #003</h3>
+                            <h2 class="section-title">The Miami Marina Murder</h2>
+                            <p class="section-subtitle" style="margin-top: 5px; margin-bottom: 25px;">
+                                <a target="_blank" href="https://www.sqlnoir.com/cases/003-The-Miami-Marina-Murder">
+                                    <img src="./assets/images/favicon-96x96.png" style="height: 22px; width: 22px; vertical-align: middle; margin-inline-end: 6px;" alt="sqlnoir.com" />
+                                    Sito ufficiale: sqlnoir.com
+                                </a>
+                            </p>
+                            <p>
+                                Nelle prime ore del 14 agosto 1986, un corpo è stato trovato galleggiare vicino ai moli di <em>Coral Bay Marina</em> a Miami. Due sospetti sono stati visti vicino alla scena del crimine.
+                                <br /><br />
+                                <strong>La tua missione:</strong>
+                                <br />
+                                • Interroga la tabella <code>crime_scene</code> per individuare il rapporto dell'omicidio a Coral Bay Marina.<br />
+                                • Esplora la tabella <code>person</code> per trovare i due sospetti iniziali (residenti a Ocean Drive e cognome che termina in "ez").<br />
+                                • Incrocia i dati con <code>hotel_checkins</code> e <code>surveillance_records</code> tramite SQL JOIN.<br />
+                                • Consulta le tabelle <code>interviews</code> e <code>confessions</code> per confermare la confessione dell'assassino.
+                            </p>
+                            <h4>Anteprima:</h4>
+                            <img class="capture" src="./assets/images/capture.jpg" alt="anteprima">
+                            <ul id="prerequisites" class="col-1">
+                                <li>JOIN relazionali SQL (JOIN / INNER JOIN)</li>
+                                <li>Ricerche con caratteri jolly (LIKE, %) e sottoquery</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row clearfix">
+                    <div class="col-39">
+                        <div class="section-heading">
+                            <h3>Apprendimento</h3>
+                            <h2 class="section-title">Documentazione e Video</h2>
+                            <p class="section-subtitle">
+                                <a target="_blank"
+                                    href="https://www.w3schools.com/sql/sql_join.asp">
+                                    <img src="./assets/images/link.png" />
+                                    W3Schools - Guida SQL JOIN
+                                </a>
+                                <br />
+                                <a target="_blank"
+                                    href="https://www.w3schools.com/sql/sql_wildcards.asp">
+                                    <img src="./assets/images/link.png" />
+                                    W3Schools - Caratteri jolly in SQL
+                                </a>
+                                <br />
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row clearfix">
+                    <div class="col-39">
+                        <div class="section-heading">
+                            <h3>Aiuto</h3>
+                            <h2 class="section-title">Consigli e indizi</h2>
+                            <p class="section-subtitle">
+                                <a target="_blank"
+                                    href="https://discord.com/channels/1175764392307077120/1175764601716092948">Discussione su Discord</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!--End of Ctf-->
+        </main>
+        <!--End Main Content Area-->
+
+        <a id="scrollUp" href="#wrapper" style="position: fixed; z-index: 1000;" title="Torna all'inizio"></a>
+    </div>
+</body>
+
+</html>

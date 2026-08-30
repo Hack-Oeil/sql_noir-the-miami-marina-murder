@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+
+<head lang="ja">
+    <meta charset="UTF-8">
+    <!--Page Title-->
+    <title>Hack-Oeil - Cyrhades CTF</title>
+    <!--Meta Keywords and Description-->
+    <meta name="keywords" content="">
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <link rel="shortcut icon" href="./assets/images/favicon.ico" title="Favicon" />
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700,800' rel='stylesheet' type='text/css'>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.self !== window.top) {
+                document.querySelectorAll('a').forEach((link) => {
+                    link.addEventListener('click', (event) => {
+                        const a = event.target.closest('a[href^="http"]');
+                        if (a) {
+                            event.preventDefault();
+                            window.parent.postMessage({
+                                type: "open-external",
+                                url: a.href
+                            }, "*");
+                        }
+                    });
+                });
+            }
+        });
+    </script>
+</head>
+
+<body>
+
+    <div id="wrapper">
+        <!--Main Content Area-->
+        <main id="content">
+            <!--Ctf-->
+            <section class="ctf scrollto">
+                <div class="row clearfix">
+                    <div class="col-39">
+                        <div class="section-heading">
+                            <h3>事件 #003</h3>
+                            <h2 class="section-title">The Miami Marina Murder</h2>
+                            <p class="section-subtitle" style="margin-top: 5px; margin-bottom: 25px;">
+                                <a target="_blank" href="https://www.sqlnoir.com/cases/003-The-Miami-Marina-Murder">
+                                    <img src="./assets/images/favicon-96x96.png" style="height: 22px; width: 22px; vertical-align: middle; margin-inline-end: 6px;" alt="sqlnoir.com" />
+                                    公式サイト: sqlnoir.com
+                                </a>
+                            </p>
+                            <p>
+                                1986年8月14日の早朝、マイアミの <em>Coral Bay Marina</em> 桟橋付近で遺体が発見されました。現場近くで2名の容疑者が目撃されています。
+                                <br /><br />
+                                <strong>あなたの任務：</strong>
+                                <br />
+                                • <code>crime_scene</code> テーブルからコーラルベイ・マリーナの殺人事件記録を検索する。<br />
+                                • <code>person</code> テーブルを探索して初期容疑者（Ocean Drive在住、名前の末尾が「ez」）を特定する。<br />
+                                • SQL JOIN を使用してホテルのチェックイン記録と防犯カメラのデータを照合する。<br />
+                                • <code>interviews</code> および <code>confessions</code> テーブルを調査して犯人の自白を確認する。
+                            </p>
+                            <h4>プレビュー:</h4>
+                            <img class="capture" src="./assets/images/capture.jpg" alt="プレビュー">
+                            <ul id="prerequisites" class="col-1">
+                                <li>リレーショナル SQL JOIN (JOIN, INNER JOIN)</li>
+                                <li>ワイルドカード検索 (LIKE, %) とデータ照合・推論</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row clearfix">
+                    <div class="col-39">
+                        <div class="section-heading">
+                            <h3>学習</h3>
+                            <h2 class="section-title">ドキュメントと動画</h2>
+                            <p class="section-subtitle">
+                                <a target="_blank"
+                                    href="https://www.w3schools.com/sql/sql_join.asp">
+                                    <img src="./assets/images/link.png" />
+                                    W3Schools - SQL JOIN ガイド
+                                </a>
+                                <br />
+                                <a target="_blank"
+                                    href="https://www.w3schools.com/sql/sql_wildcards.asp">
+                                    <img src="./assets/images/link.png" />
+                                    W3Schools - SQL ワイルドカード
+                                </a>
+                                <br />
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row clearfix">
+                    <div class="col-39">
+                        <div class="section-heading">
+                            <h3>ヘルプ</h3>
+                            <h2 class="section-title">ヒントとアドバイス</h2>
+                            <p class="section-subtitle">
+                                <a target="_blank"
+                                    href="https://discord.com/channels/1175764392307077120/1175764601716092948">Discord スレッド</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!--End of Ctf-->
+        </main>
+        <!--End Main Content Area-->
+
+        <a id="scrollUp" href="#wrapper" style="position: fixed; z-index: 1000;" title="トップへ戻る"></a>
+    </div>
+</body>
+
+</html>

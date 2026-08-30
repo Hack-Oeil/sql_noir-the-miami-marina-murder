@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+
+<head lang="vi">
+    <meta charset="UTF-8">
+    <!--Page Title-->
+    <title>Hack-Oeil - Các CTF của Cyrhades</title>
+    <!--Meta Keywords and Description-->
+    <meta name="keywords" content="">
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <link rel="shortcut icon" href="./assets/images/favicon.ico" title="Favicon" />
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700,800' rel='stylesheet' type='text/css'>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.self !== window.top) {
+                document.querySelectorAll('a').forEach((link) => {
+                    link.addEventListener('click', (event) => {
+                        const a = event.target.closest('a[href^="http"]');
+                        if (a) {
+                            event.preventDefault();
+                            window.parent.postMessage({
+                                type: "open-external",
+                                url: a.href
+                            }, "*");
+                        }
+                    });
+                });
+            }
+        });
+    </script>
+</head>
+
+<body>
+
+    <div id="wrapper">
+        <!--Main Content Area-->
+        <main id="content">
+            <!--Ctf-->
+            <section class="ctf scrollto">
+                <div class="row clearfix">
+                    <div class="col-39">
+                        <div class="section-heading">
+                            <h3>Vụ án #003</h3>
+                            <h2 class="section-title">The Miami Marina Murder</h2>
+                            <p class="section-subtitle" style="margin-top: 5px; margin-bottom: 25px;">
+                                <a target="_blank" href="https://www.sqlnoir.com/cases/003-The-Miami-Marina-Murder">
+                                    <img src="./assets/images/favicon-96x96.png" style="height: 22px; width: 22px; vertical-align: middle; margin-inline-end: 6px;" alt="sqlnoir.com" />
+                                    Trang web chính thức: sqlnoir.com
+                                </a>
+                            </p>
+                            <p>
+                                Vào rạng sáng ngày 14 tháng 8 năm 1986, một thi thể được phát hiện trôi dạt gần cầu tàu của <em>Coral Bay Marina</em> ở Miami. Hai nghi phạm tiềm năng đã được nhìn thấy gần hiện trường.
+                                <br /><br />
+                                <strong>Nhiệm vụ của bạn:</strong>
+                                <br />
+                                • Truy vấn bảng <code>crime_scene</code> để xem báo cáo án mạng tại Coral Bay Marina.<br />
+                                • Khám phá bảng <code>person</code> để xác định các nghi phạm ban đầu (sống trên đường Ocean Drive và tên kết thúc bằng "ez").<br />
+                                • Đối chiếu dữ liệu khách sạn và giám sát camera bằng các lệnh SQL JOIN.<br />
+                                • Kiểm tra các bảng <code>interviews</code> và <code>confessions</code> để xác nhận lời thú tội của kẻ sát nhân.
+                            </p>
+                            <h4>Xem trước:</h4>
+                            <img class="capture" src="./assets/images/capture.jpg" alt="xem trước">
+                            <ul id="prerequisites" class="col-1">
+                                <li>Phép nối bảng SQL quan hệ (JOIN / INNER JOIN)</li>
+                                <li>Tìm kiếm với ký tự đại diện (LIKE, %) và đối chiếu dữ liệu</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row clearfix">
+                    <div class="col-39">
+                        <div class="section-heading">
+                            <h3>Học tập</h3>
+                            <h2 class="section-title">Tài liệu & Video</h2>
+                            <p class="section-subtitle">
+                                <a target="_blank"
+                                    href="https://www.w3schools.com/sql/sql_join.asp">
+                                    <img src="./assets/images/link.png" />
+                                    W3Schools - Hướng dẫn SQL JOIN
+                                </a>
+                                <br />
+                                <a target="_blank"
+                                    href="https://www.w3schools.com/sql/sql_wildcards.asp">
+                                    <img src="./assets/images/link.png" />
+                                    W3Schools - Ký tự đại diện SQL
+                                </a>
+                                <br />
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row clearfix">
+                    <div class="col-39">
+                        <div class="section-heading">
+                            <h3>Trợ giúp</h3>
+                            <h2 class="section-title">Lời khuyên và gợi ý</h2>
+                            <p class="section-subtitle">
+                                <a target="_blank"
+                                    href="https://discord.com/channels/1175764392307077120/1175764601716092948">Chủ đề trên Discord</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!--End of Ctf-->
+        </main>
+        <!--End Main Content Area-->
+
+        <a id="scrollUp" href="#wrapper" style="position: fixed; z-index: 1000;" title="Cuộn lên đầu"></a>
+    </div>
+</body>
+
+</html>

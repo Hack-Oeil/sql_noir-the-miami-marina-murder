@@ -1,0 +1,11 @@
+{
+  "id": "case-004",
+  "title": "O Assassinato no Baile de Máscaras da Meia-Noite",
+  "description": "Leonard Pierce foi assassinado em um baile de máscaras em Coconut Grove. Siga as pistas para revelar o verdadeiro assassino.",
+  "brief": "Em 31 de outubro de 1987, em um baile de máscaras na mansão de Coconut Grove, Leonard Pierce foi encontrado morto no jardim. Você consegue juntar todas as pistas para expor o verdadeiro assassino?",
+  "objectives": ["Revele o verdadeiro assassino deste caso complexo."],
+  "solution": {
+    "successMessage": "Trabalho de detetive excepcional! As evidências mostram conclusivamente que Marco Santos é o verdadeiro assassino.",
+    "explanation": "Você começou recuperando o registro da cena do crime e examinando os depoimentos das testemunhas, que mencionavam uma reserva de hotel no The Grand Regency (quarto 707 em 19871030).\nFiltrando os check-ins do hotel por essas pistas, retornaram múltiplas entradas.\nUm JOIN com os registros de vigilância reduziu o campo a uma entrada-chave que registrou um indivíduo gritando ao telefone (\"Eu vou matar ele!\").\nRevisando os registros telefônicos, você encontrou uma ligação para Victor DiMarco contendo a frase \"Por que você matou ele, cara? Devia ter deixado o carpinteiro fazer o trabalho dele!\"\nIdentificando o destinatário dessa ligação e interrogando-o, revelou-se que ele não era o assassino, mas insinuou que o verdadeiro assassino é um Carpinteiro que dirige uma Lamborghini.\nCruzando o registro de veículos com a tabela de pessoas (filtrando por profissão \"Carpinteiro\" e modelo de carro \"Lamborghini\") resultou em um candidato.\nUm interrogatório final com esse candidato resultou em uma confissão.\nAssim, o verdadeiro assassino é Marco Santos."
+  }
+}

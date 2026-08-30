@@ -1,0 +1,14 @@
+{
+  "id": "case-003",
+  "title": "The Miami Marina Murder",
+  "description": "In der Coral Bay Marina wurde eine Leiche gefunden. Zwei Verdächtige wurden in der Nähe gesehen. Finden Sie den Mörder und bringen Sie ihn vor Gericht.",
+  "brief": "In den frühen Morgenstunden des 14. August 1986 wurde in der Coral Bay Marina eine treibende Leiche entdeckt. Ihre Aufgabe ist es, den Mörder zu fassen.\nDieser Fall erfordert möglicherweise den Einsatz von JOINs, Wildcard-Suchen und logischer Schlussfolgerung. An die Arbeit, Detektiv.",
+  "objectives": [
+    "Finden Sie den Mörder. (Beginnen Sie mit der Suche nach dem Tatort und ermitteln Sie von dort aus weiter)"
+  ],
+  "solution": {
+    "answer": "Thomas Brown",
+    "successMessage": "Hervorragende Detektivarbeit! Thomas Brown hat das Verbrechen gestanden. Hier ist Ihr FLAG: FLAG{th0m4s_br0wn_murd3r3r}",
+    "explanation": "Die Ermittlungen begannen mit zwei Zeugen vom Tatort: einer wohnte am Ocean Drive, der Name des anderen endete auf \"ez\".\nNach deren Vernehmung wurden die Hotel-Check-ins anhand von zwei Hinweisen gefiltert: nach Datum und Überwachungsaufnahmen.\nNur drei Personen passten zu beiden Kriterien.\nBei den Befragungen gestand schließlich Thomas Brown die Tat."
+  }
+}
