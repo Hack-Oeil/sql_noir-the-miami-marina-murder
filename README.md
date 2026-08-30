@@ -1,7 +1,7 @@
-# CTF Web / SQL - Case 003 - The Miami Marina Murder
+# CTF SQL - Case 003 - The Miami Marina Murder
 
 ## Présentation du CTF 
-**Case #003** dans **les CTFs de Cyrhades**
+**Challenge #683** dans **les CTFs de Cyrhades**
 
 Aux premières heures du 14 août 1986, un corps est découvert près des quais de *Coral Bay Marina* à Miami. Deux suspects potentiels ont été aperçus non loin des lieux. Suivez les indices, croisez les pistes et interrogez la base de données SQL pour démasquer le meurtrier.
 
